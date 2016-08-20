@@ -5,6 +5,6 @@ EvoSuite is a fully automated JUnit test suites generator for Java classes, targ
 * [EvoSuite Tutorials](http://www.evosuite.org/evosuite-tutorials/)
 * [[Regression Test Generation using EvoSuite (EvoSuiteR) | Regression Testing]]
 
-For general discussion and latest news on EvoSuite, please visit and follow our [mailing list](https://groups.google.com/forum/#!forum/evosuite) and visit [Evosuite.org](http://evosuite.org).
+For general discussion and latest news on EvoSuite, please visit and follow our [mailing list](https://groups.google.com/forum/#!forum/evosuite) or visit [Evosuite.org](http://evosuite.org).
 
 EvoSuite has resulted in a number of publications, all of which are available at http://www.evosuite.org/publications/.
