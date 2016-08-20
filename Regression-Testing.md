@@ -41,3 +41,7 @@ the two versions:
 java -jar evosuite.jar -regressionSuite -projectCP "a/project.jar:a/dependency.jar" -Dregressioncp="b/project-new.jar:b/dependency.jar" -target project.jar
 ```
 When generating differential tests across two versions of a program, it is likely that not all classes have been modified across the two versions. EvoSuiteR has a functionality to only generate tests for pairs of classes where the underlying code has been changed. To enable this, you can add the option `-Dregression_skip_similar=true`.
+
+
+***
+[Mirror of this page on EvoSuite.org](http://www.evosuite.org/evosuiter/)
