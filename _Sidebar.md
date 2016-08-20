@@ -5,7 +5,7 @@
 
 ### Getting EvoSuite
 * [Latest Release](http://www.evosuite.org/downloads/)
-* [Nightly Build](http://latest.evosuite.org)
+* [Nightly Build (experimental)](http://latest.evosuite.org)
 * [Eclipse Plugin](http://www.evosuite.org/documentation/eclipse-plugin/)
 * [IntelliJ Plugin](http://www.evosuite.org/documentation/intellij-idea-plugin/)
 * [Maven Plugin](http://www.evosuite.org/documentation/maven-plugin/)
