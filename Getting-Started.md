@@ -34,7 +34,7 @@ For more details on the command line configurations, please visit [EvoSuite comm
 
 ## [Optional] IDE Plugins
 
-If you are using an IDE, there are [experimental] EvoSuite plugins available:
+If you are using an IDE, there are (experimental) EvoSuite plugins available:
 
 * [Eclipse Plugin](http://www.evosuite.org/documentation/eclipse-plugin/)
 * [IntelliJ Plugin](http://www.evosuite.org/documentation/intellij-idea-plugin/)
