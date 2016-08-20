@@ -34,7 +34,7 @@ Class dependencies can also be provided to the projectCP/regressioncp, using the
 
 EvoSuiteR can also be used to generate tests for all class pairs between two `.jar` packages.
 
-Assuming we have a `a/project.jar` and a new version of this program `b/project.jar`, and the two programs have different set of dependencies – which for the sake of brevity, we only include one dependency, but as many dependencies can be put on the classpath – the following command can be used to generate a test suite for all pairs of classes across
+Assuming we have a program `a/project.jar` and a new version of this program `b/project.jar`, and the two programs have different set of dependencies – which for the sake of brevity, we only include one dependency, but as many dependencies can be put on the classpath – the following command can be used to generate a test suite for all pairs of classes across
 the two versions:
 
 ```bash
