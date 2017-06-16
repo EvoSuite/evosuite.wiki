@@ -198,7 +198,7 @@ Now we need to tell the Java compiler where to find all these things, for which 
 
     export CLASSPATH=target/classes:evosuite-runtime-1.0.5.jar:evosuite-tests:target/dependency/junit-4.12.jar:target/dependency/hamcrest-core-1.3.jar
     
-> **WINDOWS - NOTE 1:** The path separator on Windows is the semi-colon `;` and colon `:` on Unix-like systems.
+> **WINDOWS - NOTE 1:** The path separator on Windows is the semi-colon `;` while on Unix-like systems it's the colon `:`.
 
 > **WINDOWS - NOTE 2:** Although not usually necessary, you may need to use the backslash `\` for directory separator on Windows.
 
