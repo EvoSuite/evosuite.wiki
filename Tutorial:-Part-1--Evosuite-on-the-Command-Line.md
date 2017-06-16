@@ -118,12 +118,12 @@ Download evosuite-1.0.5.jar and evosuite-standalone-runtime-1.0.5.jar:
 
 As the name suggests, the executable jar file can be executed. Try the following
 
-    java -jar evosuite-1.0.3.jar
+    java -jar evosuite-1.0.5.jar
     
 
 You will see the following output:
 
-    * EvoSuite 1.0.3
+    * EvoSuite 1.0.5
     usage: EvoSuite
     ...
     
@@ -132,7 +132,7 @@ This output is EvoSuite listing all the possible command-line options, as we hav
 
 To make the rest of this tutorial easier to read, we will create an environment variable to point to EvoSuite.
 
-    export EVOSUITE="java -jar $(pwd)/evosuite-1.0.3.jar"
+    export EVOSUITE="java -jar $(pwd)/evosuite-1.0.5.jar"
 
 > **WINDOWS:** You can achieve the same thing using: `set EVOSUITE=java -jar "%CD%"\evosuite-1.0.5.jar`
 
@@ -183,7 +183,7 @@ The rest of the file consists of the actual tests. The tests use JUnit 4 and are
 Let's compile the tests. The compiler will need several things on the classpath:
 
 *   `target/classes`: This is the root directory which we need for the tutorial.Stack class
-*   `evosuite-runtime-1.0.3.jar`: This is the EvoSuite runtime library.
+*   `evosuite-runtime-1.0.5.jar`: This is the EvoSuite runtime library.
 *   `evosuite-tests`: This is the root directory where we put the test class files
 *   `junit-4.12.jar` and `hamcrest-core-1.3.jar`: We need JUnit to execute JUnit tests.
 
