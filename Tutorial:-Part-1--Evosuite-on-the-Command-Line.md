@@ -1,5 +1,3 @@
-# Tutorial Part 1: EvoSuite on the Command Line
-
 ## What you will learn in this tutorial
 
 *   Obtaining EvoSuite
