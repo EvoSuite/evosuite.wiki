@@ -8,7 +8,7 @@
 
 ## Prerequisites
 
-> **NOTE:** This tutorial is mainly written for unix-like operating systems (e.g., Linux, MacOS). If you are a **Windows** user, please look for windows-specific commands/notes.
+> **NOTE:** This tutorial is mainly written for unix-like operating systems (e.g., Linux, MacOS). If you are a **Windows** user, please look for windows-specific commands/tips.
 
 The first prerequisite for this tutorial is a working Java 8 JDK installation and a command-line prompt, with `java` and `javac` on the classpath. To check if you are set up, fire up a terminal and try the following:
 
