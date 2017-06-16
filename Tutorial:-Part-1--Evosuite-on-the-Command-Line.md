@@ -41,7 +41,7 @@ For the first part of the tutorial, we will be testing a simple Stack datastruct
     wget http://evosuite.org/files/tutorial/Tutorial_Stack.zip
     unzip Tutorial_Stack.zip
 
-> **WINDOWS**: Download the tutorial http://evosuite.org/files/tutorial/Tutorial_Stack.zip and extract it in your desired folder. Then open Command Prompt (`cmd`) and `cd` to the folder containing the tutorial.
+> **WINDOWS**: Download the tutorial http://evosuite.org/files/tutorial/Tutorial_Stack.zip and extract it to your desired folder. Then open Command Prompt (`cmd`) and `cd` to the extracted tutorial folder.
 
 Now let's have a closer look at this example. Change into the main directory, which is also where we will be running EvoSuite:
 
