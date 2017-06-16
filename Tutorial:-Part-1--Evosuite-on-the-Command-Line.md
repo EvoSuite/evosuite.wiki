@@ -198,7 +198,7 @@ Now we need to tell the Java compiler where to find all these things, for which 
 
     export CLASSPATH=target/classes:evosuite-runtime-1.0.5.jar:evosuite-tests:target/dependency/junit-4.12.jar:target/dependency/hamcrest-core-1.3.jar
     
-> **WINDOWS - NOTE 1:** The path separator on Windows is the semi-colon `;` while on Unix-like systems it's the colon `:`.
+> **WINDOWS - NOTE 1:** The path separator on Windows is the semicolon `;` while on Unix-like systems it's the colon `:`.
 
 > **WINDOWS - NOTE 2:** Although not usually necessary, you may need to use the backslash `\` for directory separator on Windows.
 
@@ -333,7 +333,7 @@ If we now only want to have tests that cover the remaining 4 branch coverage goa
 
     $EVOSUITE -class tutorial.Stack -Djunit=tutorial.StackTest -projectCP target/classes:target/test-classes -criterion branch
     
-> **WINDOWS:** Remember to use the semi-colon path separator (`;`) instead of colon (`:`) when running this command on Windows.
+> **WINDOWS:** Remember to use the semicolon path separator (`;`) instead of colon (`:`) when running this command on Windows.
 
 Take a look at `evosuite-tests/tutorial/Stack_ESTest.java` to check that it worked.
 
