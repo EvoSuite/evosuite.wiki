@@ -1,7 +1,7 @@
 EvoSuite is a fully automated JUnit test suites generator for Java classes, targeting code coverage criteria such as branch coverage. It uses an evolutionary approach based on a genetic algorithm to derive test suites. To improve readability, the generated unit tests are minimized, and regression assertions that capture the current behavior of the tested classes are added to the tests.
 
 * [[Getting Started | Getting Started]]
-* [EvoSuite on the Command Line](http://www.evosuite.org/documentation/tutorial-part-1/)
+* [[EvoSuite on the Command Line | Tutorial: Part 1  Evosuite on the Command Line]]
 * [EvoSuite Tutorials](http://www.evosuite.org/evosuite-tutorials/)
 * [[Regression Test Generation using EvoSuite (EvoSuiteR) | Regression Testing]]
 
