@@ -30,7 +30,7 @@ For example, if in your current directory, you have a sub-directory `classes` in
 java -jar evosuite.jar -generateSuite -projectCP "classes" -class HellWorld
 ```
 
-For more details on the command line configurations, please visit [EvoSuite command-line tutorial](http://www.evosuite.org/documentation/commandline/).
+For more details on the command line configurations, please visit [[EvoSuite command-line tutorial | Tutorial: Part 1  Evosuite on the Command Line]].
 
 ## [Optional] IDE Plugins
 
