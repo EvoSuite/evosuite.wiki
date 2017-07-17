@@ -13,7 +13,7 @@
 ***
 
 ### Documentation
-* [Command Line](http://www.evosuite.org/documentation/tutorial-part-1/)
+* [[Command Line | Tutorial: Part 1  Evosuite on the Command Line]]
 * [Maven Integration](http://www.evosuite.org/documentation/tutorial-part-2/)
 * [Running Experiments](http://www.evosuite.org/documentation/tutorial-part-3/)
 * [Extending EvoSuite](http://www.evosuite.org/documentation/tutorial-part-4/)
